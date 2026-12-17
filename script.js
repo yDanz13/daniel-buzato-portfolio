@@ -1,0 +1,1 @@
+// sem efeitos de cursor
